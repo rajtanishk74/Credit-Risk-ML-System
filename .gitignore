@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.pytest_cache/
+credit_risk_model.pkl
+best_threshold.pkl
+*.download

@@ -2,9 +2,17 @@
 
 A web-based credit-risk assessment application built with FastAPI, a trained machine-learning model, and an interactive HTML/CSS/JavaScript interface. It returns a default-risk probability and a low-risk/high-risk classification.
 
-## Upstream project
+## Project contents
 
-This deployment is based on the public project [tanishq-latent/Credit-Risk-Assesment-using-SHAP](https://github.com/tanishq-latent/Credit-Risk-Assesment-using-SHAP). The original notebook and dataset remain available in that upstream repository.
+- `Credit_Risk.ipynb` — original model development and explainability notebook.
+- `credit_risk_dataset.csv` — original training dataset.
+- `main.py` — FastAPI prediction service and static frontend server.
+- `static/` — original browser interface assets.
+- `render.yaml` — Render deployment blueprint.
+
+## Upstream attribution
+
+The original project is [tanishq-latent/Credit-Risk-Assesment-using-SHAP](https://github.com/tanishq-latent/Credit-Risk-Assesment-using-SHAP). The notebook, dataset, and frontend are copied from that public repository. The trained model artifacts are fetched at startup from a pinned upstream commit rather than duplicated here.
 
 ## How it works
 
@@ -32,7 +40,7 @@ Open http://127.0.0.1:8000. API documentation is available at http://127.0.0.1:8
 
 This repository includes `render.yaml`. In Render, choose **New + → Blueprint**, connect this GitHub repository, and deploy the detected `credit-risk-assessment` service. Render installs the dependencies and starts Uvicorn using the configured port.
 
-The two trained model artifacts are downloaded from the pinned upstream GitHub commit when the service starts. They are intentionally not duplicated in this repository. The first startup therefore needs outbound access to GitHub and may take a little longer.
+The two trained model artifacts are downloaded from the pinned upstream GitHub commit when the service starts. The first startup therefore needs outbound access to GitHub and may take a little longer.
 
 ## Important notes
 

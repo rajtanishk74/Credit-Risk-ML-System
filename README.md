@@ -10,10 +10,6 @@ A web-based credit-risk assessment application built with FastAPI, a trained mac
 - `static/` — original browser interface assets.
 - `render.yaml` — Render deployment blueprint.
 
-## Upstream attribution
-
-The original project is [tanishq-latent/Credit-Risk-Assesment-using-SHAP](https://github.com/tanishq-latent/Credit-Risk-Assesment-using-SHAP). The notebook, dataset, and frontend are copied from that public repository. The trained model artifacts are fetched at startup from a pinned upstream commit rather than duplicated here.
-
 ## How it works
 
 1. The applicant enters financial, employment, and credit-history details.
@@ -28,7 +24,7 @@ Requires Python 3.11.
 
 ```bash
 python -m venv .venv
-# Windows: .venv\Scripts\activate
+# Windows: .venv\\Scripts\\activate
 # macOS/Linux: source .venv/bin/activate
 pip install -r requirements.txt
 uvicorn main:app --reload

@@ -1,7 +1,6 @@
 from contextlib import asynccontextmanager
 from pathlib import Path
 from urllib.request import urlopen
-import os
 
 import joblib
 import pandas as pd
